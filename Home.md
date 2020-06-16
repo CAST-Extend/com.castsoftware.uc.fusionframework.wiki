@@ -29,3 +29,15 @@ Please consider all necessary steps to validate and to test the Extension in you
 
 
 ## Introduction
+The Fusion Framework extension generates links between JSPs to Java Method of the Controller Class which are referred through the Tiles 1.0 and Spring Bean 2.0 related XML files which are referred in the web.xml of the Application.
+
+## In what situation should you install this extension?
+Use this extension to cover the transactions of an application using CAST Management Studio or AIP Console. Used for Application where Tiles and Spring Bean are used with Fusion Framework.
+
+## AIP Console compatibility
+This extension has been tested with AIP Console 1.15.x and above, and AIP 8.3.22 and above.
+
+## Supported DBMS servers
+This extension is compatible with CSS 2.0/3.0
+
+## Download, installation and configuration instructions
