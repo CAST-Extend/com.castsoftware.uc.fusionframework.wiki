@@ -50,14 +50,20 @@ The output can be validated using Enlighten and Transaction coverage between JSP
 ## What results can you expect?
 The link between the JSP and the Controller method is achieved via the Tiles and Spring Bean:
 ![](https://user-images.githubusercontent.com/66819822/84792812-f8017880-b011-11ea-9044-f20fac3116b1.PNG)
+
 Here the link is achieved through the Tiles and Spring Bean file :
-https://user-images.githubusercontent.com/66819822/84793650-0308d880-b013-11ea-8dae-e98ecbba5c3c.PNG
-https://user-images.githubusercontent.com/66819822/84793680-07cd8c80-b013-11ea-9688-705e0a9dec47.PNG
+
+![](https://user-images.githubusercontent.com/66819822/84793650-0308d880-b013-11ea-8dae-e98ecbba5c3c.PNG)
+
+![](https://user-images.githubusercontent.com/66819822/84793680-07cd8c80-b013-11ea-9688-705e0a9dec47.PNG)
 
 The link between the JSP and the Controller method is achieved via the Spring Bean:
-https://user-images.githubusercontent.com/66819822/84792871-094a8500-b012-11ea-8a19-083a595e6009.PNG
+
+![](https://user-images.githubusercontent.com/66819822/84792871-094a8500-b012-11ea-8a19-083a595e6009.PNG)
+
 Here the link is achieved through Spring Bean file :
-https://user-images.githubusercontent.com/66819822/84793703-0dc36d80-b013-11ea-9ac3-2ac0eb56df83.PNG
+
+![](https://user-images.githubusercontent.com/66819822/84793703-0dc36d80-b013-11ea-9ac3-2ac0eb56df83.PNG)
 
 Pre-processing of the Spring Bean file without the Xpath is also handled through the extension
 
