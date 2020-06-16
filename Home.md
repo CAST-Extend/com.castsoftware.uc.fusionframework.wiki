@@ -12,8 +12,6 @@ Please consider all necessary steps to validate and to test the Extension in you
 
   [Configuration instructions](#Configuration)
 
-  [Operation instructions](#Operation)
-
   [Analysis processing](#Analysis)
 
   [Checks to be performed upon analysis](#Checks)
@@ -41,3 +39,16 @@ This extension has been tested with AIP Console 1.15.x and above, and AIP 8.3.22
 This extension is compatible with CSS 2.0/3.0
 
 ## Download, installation and configuration instructions
+Follow the instructions available at https://doc.castsoftware.com/display/EXTEND/Extending+CAST+AIP to download and install the extension. No configuration is required. The analysis automatically executes the extension when the Java analyzer is invoked.
+
+## Analysis processing
+The analysis automatically executes the extension during the Java analysis and after the Application scan completes (Application_end).
+
+## Checks to be performed upon analysis
+The output can be validated using Enlighten and Transaction coverage between JSP to Controller's method - formBackingObject . 
+
+## What results can you expect?
+The link between the JSP and the Controller method is achieved:
+
+
+
