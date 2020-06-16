@@ -49,6 +49,7 @@ The output can be validated using Enlighten and Transaction coverage between JSP
 
 ## What results can you expect?
 The link between the JSP and the Controller method is achieved:
-
+![](https://user-images.githubusercontent.com/66819822/84792812-f8017880-b011-11ea-9044-f20fac3116b1.PNG)
+Here the link is achieved through the Tiles and Spring Bean file :
 
 
