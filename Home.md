@@ -53,9 +53,9 @@ The link between the JSP and the Controller method is achieved via the Tiles and
 
 Here the link is achieved through the Tiles and Spring Bean file :
 
-![](https://user-images.githubusercontent.com/66819822/84793650-0308d880-b013-11ea-8dae-e98ecbba5c3c.PNG)
+![](https://user-images.githubusercontent.com/66819822/86319080-370a0d80-bc51-11ea-956d-135774d8d1c7.PNG)
 
-![](https://user-images.githubusercontent.com/66819822/84795723-7a3f6c00-b015-11ea-9f55-81b4a93d8bbf.PNG)
+![](https://user-images.githubusercontent.com/66819822/86319075-35404a00-bc51-11ea-926a-5e48c389e5ec.PNG)
 
 The link between the JSP and the Controller method is achieved via the Spring Bean:
 
@@ -63,7 +63,7 @@ The link between the JSP and the Controller method is achieved via the Spring Be
 
 Here the link is achieved through Spring Bean file :
 
-![](https://user-images.githubusercontent.com/66819822/84795742-80354d00-b015-11ea-846a-c792f418c99a.PNG)
+![](https://user-images.githubusercontent.com/66819822/86319079-36717700-bc51-11ea-92fe-0a93b1d60c3d.PNG)
 
 Pre-processing of the Spring Bean file without the Xpath is also handled through the extension
 
