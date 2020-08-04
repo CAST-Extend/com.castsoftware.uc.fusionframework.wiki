@@ -1,4 +1,5 @@
 Welcome to the com.castsoftware.uc.fusionframework wiki!
+
 Warning: The Extension described in this document is delivered as-is. This Extension is made available by CAST User Community and governed by Open Source License.
 Please consider all necessary steps to validate and to test the Extension in your environment before using it in production. The extension is published under GNU LGPL v3 open source license.
 # Table of Content
@@ -75,8 +76,11 @@ None
 
 ## Release Notes
 Version 1.0.0
+
  Initial publication
+
 Version 1.0.1
+
 Changes made to parse more Spring Bean files(*.servlet.xml,*-etof-config.xml,*-web-tier-config.xml like Fusion-web-tier-config.xml) to support another Application.
 
 
