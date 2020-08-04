@@ -76,5 +76,7 @@ None
 ## Release Notes
 Version 1.0.0
  Initial publication
+Version 1.0.1
+Changes made to parse more Spring Bean files(*.servlet.xml,*-etof-config.xml,*-web-tier-config.xml like Fusion-web-tier-config.xml) to support another Application.
 
 
