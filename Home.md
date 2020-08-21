@@ -82,5 +82,5 @@ Version 1.0.0
 Version 1.0.1
 
 Changes made to parse more Spring Bean files(*.servlet.xml,*-etof-config.xml,*-web-tier-config.xml like Fusion-web-tier-config.xml) to support another Application.
-
-
+Changes made to support the different tagging of Value from *-servlet.xml kind of files
+![](https://user-images.githubusercontent.com/66819822/90886092-60ccee80-e3cf-11ea-95a5-f9d70c661380.PNG)
