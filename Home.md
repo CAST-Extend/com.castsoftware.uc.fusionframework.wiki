@@ -84,3 +84,5 @@ Version 1.0.1
 Changes made to parse more Spring Bean files(*.servlet.xml,*-etof-config.xml,*-web-tier-config.xml like Fusion-web-tier-config.xml) to support another Application.
 Changes made to support the different tagging of Value from *-servlet.xml kind of files
 ![](https://user-images.githubusercontent.com/66819822/90886422-f7011480-e3cf-11ea-92f3-2fa1f822f913.PNG)
+Bean ID is mandatory but Bean Class can be optional like the below :
+![](https://user-images.githubusercontent.com/66819822/90896295-00df4380-e3e1-11ea-83bc-4e74e673e483.PNG)
